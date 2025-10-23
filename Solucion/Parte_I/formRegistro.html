@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Registro</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        form { border: 1px solid #ccc; padding: 15px; margin-bottom: 15px; }
+        #formConfidencial { display: none; }
+    </style>
+</head>
+<body>
+
+    <form action="" method="post">
+        <h2>DIRECCIÓN DE ENVÍO</h2>
+        Calle Principal: <input type="text" name="calle">
+        <br><br>
+        Transversal: <input type="text" name="transversal">
+        <br><br>
+        
+        <input type="checkbox" id="checkPropietario" name="entrega" value="propietario"> 
+        <label for="checkPropietario">Entrega al propietario</label>
+        <br>
+        <input type="checkbox" id="checkTercero" name="entrega" value="tercero"> 
+        <label for="checkTercero">Entrega a un tercero</label>
+        <br><br>
+        
+        Cantones: 
+        <select name="cantones">
+            <option value="Quito">Quito</option>
+        </select>
+        <br><br>
+        
+        <input type="submit" id="btnEnviarDatos" value="ENVIAR DATOS" disabled>
+    </form>
+
+    <div id="formConfidencial">
+        <form action="" method="post">
+            <h2>INFORMACIÓN CONFIDENCIAL</h2>
+            Código Postal: <input type="text" name="codigo_postal">
+            <br><br>
+            Referencia de la Dirección:
+            <textarea name="referencia" rows="4" cols="50"></textarea>
+            <br><br>
+            <input type="submit" value="Guardar">
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+/* Estilos para index.html */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+
+.header {
+    background: #00b0f0; /* Cyan */
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    color: #000;
+}
+.header img {
+    margin-right: 20px;
+}
+
+.nav {
+    background: #ffff00; /* Amarillo */
+    padding: 10px;
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+}
+.nav a {
+    margin: 0 20px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    padding: 10px;
+    min-height: calc(100vh - 160px); 
+}
+
+.sidebar {
+    flex-basis: 15%;
+    border: 2px solid #ccc;
+    background: #fff;
+    padding: 10px;
+}
+.sidebar button {
+    display: block;
+    width: 100px;
+    padding: 8px;
+    margin: 20px auto;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.main-content {
+    flex-grow: 1;
+    margin: 0 10px;
+    padding: 20px;
+    background: #548b54; /* Verde */
+    color: white;
+    border: 2px solid #ccc;
+}
+.main-content h2 {
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+}
+
+.video-area {
+    flex-basis: 35%;
+    border: 2px solid #ccc;
+    padding: 10px;
+    background: #fff;
+}
+.video-placeholder {
+    width: 100%;
+    height: 300px;
+    background: #000;
+    color: #888;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+
+.footer {
+    background: #ffff00; /* Amarillo */
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    border-top: 2px solid #ccc;
+}
+.footer a {
+    font-weight: bold;
+    color: #333;
+}

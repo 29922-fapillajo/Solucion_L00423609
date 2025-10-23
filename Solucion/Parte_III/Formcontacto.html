@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/MisEstilos.css">
+</head>
+<body>
+
+    <h1>Contacto</h1>
+    
+    <form name="FormContacto" action="" method="post" onsubmit="return validarContacto()">
+    
+        <p>
+            <label for="correo">Correo Electrónico:</label>
+            <input type="text" id="correo" name="correo" placeholder="usuario@mail.com">
+        </p>
+        
+        <p>
+            <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+            <input type="text" id="fecha_nacimiento" name="fecha_nacimiento" placeholder="dd/mm/aaaa">
+        </p>
+        
+        <p>
+            <label for="telefono">Teléfono:</label>
+            <input type="text" id="telefono" name="telefono" placeholder="Telefono">
+        </p>
+        
+        <input type="button" value="Enviar" onclick="enviarFormulario(this)">
+    
+    </form>
+
+    <script src="validar.js"></script>
+
+</body>
+</html>

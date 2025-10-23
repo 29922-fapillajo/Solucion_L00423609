@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Producto</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        form { border: 1px solid #ccc; padding: 15px; max-width: 600px; }
+        div { border: 1px solid #eee; padding: 10px; margin-bottom: 10px; }
+        input[type="text"], textarea, input[type="number"] { width: 300px; }
+    </style>
+</head>
+<body>
+
+    <form name="FormProducto" action="" method="post">
+        <div>
+            <h2>Datos Básicos</h2>
+            <p>
+                <label for="nombre_producto">Nombre del Producto:</label>
+                <input type="text" id="nombre_producto" name="nombre_producto">
+            </p>
+            <p>
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" name="descripcion" rows="4"></textarea>
+            </p>
+            <p>
+                <label for="foto">Foto:</label>
+                <input type="file" id="foto" name="foto">
+            </p>
+            <p>
+                <input type="checkbox" id="info_confidencial" name="info_confidencial"> 
+                <label for="info_confidencial">Añadir información confidencial</label>
+            </p>
+        </div>
+        
+        <div>
+            <h2>Datos Económicos</h2>
+            <p>
+                <label for="precio">Precio:</label>
+                $ <input type="number" id="precio" name="precio" step="0.01">
+                Impuestos: 
+                <select name="impuestos">
+                    <option value="4">4%</option>
+                </select>
+            </p>
+            <p>
+                Promoción:<br>
+                <input type="radio" name="promocion" value="ninguno" id="p_ninguno" checked> <label for="p_ninguno">Ninguno</label><br>
+                <input type="radio" name="promocion" value="gratuito" id="p_gratuito"> <label for="p_gratuito">Transporte Gratuito</label><br>
+                <input type="radio" name="promocion" value="descuento" id="p_descuento"> <label for="p_descuento">Descuento 5%</label>
+            </p>
+        </div>
+        
+        <hr>
+        <input type="submit" value="Guardar Cambios">
+        
+        <input type="reset" value="Borrar los datos introducidos">
+    </form>
+    
+    <script src="script.js"></script>
+</body>
+</html>
